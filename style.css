@@ -1,0 +1,127 @@
+/* تنظیمات پایه */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+/* منو */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #222;
+    color: white;
+    padding: 10px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+nav .logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+nav ul {
+    display: flex;
+    list-style: none;
+}
+nav ul li {
+    margin-left: 20px;
+}
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+nav ul li a:hover {
+    color: #ff9800;
+}
+.burger {
+    display: none;
+    cursor: pointer;
+    flex-direction: column;
+}
+.burger div {
+    width: 25px;
+    height: 3px;
+    background: white;
+    margin: 4px;
+    transition: all 0.3s;
+}
+
+/* بخش‌ها */
+section {
+    padding: 60px 20px;
+    text-align: center;
+}
+#home {
+    background: #f4f4f4;
+}
+.team, .services-container, .projects-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.member, .service-card, .project-card {
+    background: #ff9800;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 180px;
+    transition: transform 0.3s;
+}
+.member:hover, .service-card:hover, .project-card:hover {
+    transform: scale(1.05);
+}
+
+/* فرم */
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    max-width: 400px;
+    margin: auto;
+}
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+button {
+    padding: 10px 20px;
+    border: none;
+    background: #222;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+button:hover {
+    background: #ff9800;
+}
+#formMessage {
+    color: green;
+    font-weight: bold;
+}
+
+/* واکنشگرایی موبایل */
+@media (max-width: 768px) {
+    nav ul {
+        display: none;
+        flex-direction: column;
+        background: #222;
+        position: absolute;
+        top: 50px;
+        right: 0;
+        width: 200px;
+    }
+    nav ul.active {
+        display: flex;
+    }
+    .burger {
+        display: flex;
+    }
+}
